@@ -1,6 +1,11 @@
 Grating Couplers (GC)
 #############################
 
+All four grating couplers accept only the integer values ``4`` and ``8`` for ``fiber_angle`` (in degrees). The default is ``4``.
+
+On export, the GDS parameter text records the device name and the selected angle on ``TECH.LAYER.PIN_TEXT`` (101/0). For example, the default label for ``grating_coupler_y_1310_BB`` is ``grating_coupler_y_1310,4``.
+
+
 grating_coupler_y_1310_BB
 *******************************************
 .. image:: ../images/grating_coupler_y_1310_BB.png

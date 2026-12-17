@@ -24,7 +24,7 @@ Enter the project name and path, select ``IOPTEE`` PDK in the PDK column, and cl
 
 .. image:: ../images/ASDL_5.png
 
-Wait for the contents of ``IOPTEE_Si_TFLN_400_V2p0_Latitudeda pdk symbols succeed`` to appear in the output.
+Wait for the contents of ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda pdk symbols succeed`` to appear in the output.
 
 .. image:: ../images/ASDL_6.png
 

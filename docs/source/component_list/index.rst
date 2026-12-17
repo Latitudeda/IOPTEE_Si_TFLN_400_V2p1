@@ -13,6 +13,7 @@ Component library
    mzi
    pm
    sbend
+   waveguide_terminator
 
 
 

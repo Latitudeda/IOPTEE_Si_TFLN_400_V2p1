@@ -1,10 +1,10 @@
-IOPTEE_Si_TFLN_400_V2p0_Latitudeda documentation
+IOPTEE_Si_TFLN_400_V2p1_Latitudeda documentation
 ====================================================================
 .. image:: ./images/LDA_LOGO_WIDE.png
    :width: 100%
    :align: center
 
-This documentation outlines the contents and usage of the **Latitudeda PDK** for **IOPTEE Si TFLN** (v2.0).
+This documentation outlines the contents and usage of the **Latitudeda PDK** for **IOPTEE Si TFLN** (v2.1).
 
 The PDK is compatible with **PhotoCAD** and **Advanced SDL** for layout generation. Key features and capabilities include:
 

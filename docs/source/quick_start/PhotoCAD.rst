@@ -55,14 +55,14 @@ Import IOPTEE Si TFLN into PhotoCAD
 
 First, make sure that the IOPTEE Si TFLN version matches the version of **PhotoCAD**. The version of **PhotoCAD** can be obtained in ``Run`` by running scripts in **PhotoCAD**.
 
-Extract the ``IOPTEE_Si_TFLN_400_V2p0_Latitudeda_Customer`` zip archive and copy it to the workspace folder. As shown in the figure below, the ``IOPTEE_Si_TFLN_400_V2p0_Latitudeda`` folder is in the demo folder and parallel to .venv_demo.
+Extract the ``IOPTEE_Si TFLN_400_PDK_2.1_Latitudeda_Customer.zip`` zip archive and copy it to the workspace folder. As shown in the figure below, the ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda`` folder is in the demo folder and parallel to .venv_demo.
 
 
 .. image:: ../images/PhotoCAD_6.png
 
-It's important to note that the PDK folder structure is the same as in the figure. Subfolders such as ``components`` and ``examples`` should be seen when expanding the ``IOPTEE_Si_TFLN_400_V2p0_Latitudeda`` folder. Otherwise, the import path will be wrong when you run the code.
+It's important to note that the PDK folder structure is the same as in the figure. Subfolders such as ``components`` and ``examples`` should be seen when expanding the ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda`` folder. Otherwise, the import path will be wrong when you run the code.
 
-Open and run ``IOPTEE_Si_TFLN_400_V2p0_Latitudeda/examples/link.py``. PDK will be imported successfully if there are no errors and ``link.gds`` will be exported.
+Open and run ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda/examples/link.py``. PDK will be imported successfully if there are no errors and ``link.gds`` will be exported.
 
 .. image:: ../images/PhotoCAD_7.png
 

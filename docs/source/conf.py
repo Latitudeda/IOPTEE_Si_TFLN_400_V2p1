@@ -6,8 +6,8 @@ project = 'IOPTEE Si TFLN 400 documentation'
 copyright = '2025, Latitudeda.com'
 author = 'www.latitudeda.com'
 
-release = '2.0'
-version = '2.0'
+release = '2.1'
+version = '2.1'
 
 # -- General configuration
 
