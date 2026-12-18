@@ -24,7 +24,7 @@ micro_ring
 
 
 
-if all the parameters are set to default values, the device will have 2 ports for waveguide connection. The port and pin information is listed below.  
+If all the parameters are set to default values, the device will have 2 ports for waveguide connection. The port information is listed below.  
 
 +----------------------+------------------------+------------------------+-------------+
 |      ports           |     waveguide type     | position               |   degrees   |

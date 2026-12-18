@@ -24,7 +24,7 @@ heater
 +------------------+----------------------+-------------+----------------------------------------------------------------------------------------+
 
 
-if all the parameters are set to default values, the heater will have 2 ports for waveguide connection and 6 pins for electrical connection. The port and pin information is listed below.  
+If all the parameters are set to default values, the heater will have 2 ports for waveguide connection and 6 pins for electrical connection. The port and pin information is listed below.  
 
 +-------------------+-----------------------------+------------------------+-------------+
 |     ports         | waveguide type              | position               | degrees     |

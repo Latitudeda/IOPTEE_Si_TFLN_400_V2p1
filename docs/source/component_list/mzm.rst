@@ -24,7 +24,7 @@ mzm_y_1310_BB
 |arm_length        | PositiveFloat value  | 9000        | Arm length.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 
-if all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.  
+If all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.  
 
 +----------------------+------------------------+------------------------+-------------+
 |      ports           |     waveguide type     | position               |   degrees   |
@@ -75,7 +75,7 @@ mzm_y_1550_BB
 |arm_length        | PositiveFloat value  | 9000        | Arm length.                                                                                          |
 +------------------+----------------------+-------------+------------------------------------------------------------------------------------------------------+
 
-if all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.  
+If all the parameters are set to default values, the device will have 3 ports for waveguide connection and 5 pins for electrical connection. The port and pin information is listed below.  
 
 +----------------------+------------------------+------------------------+-------------+
 |      ports           |     waveguide type     | position               |   degrees   |

@@ -55,7 +55,7 @@ Import IOPTEE Si TFLN into PhotoCAD
 
 First, make sure that the IOPTEE Si TFLN version matches the version of **PhotoCAD**. The version of **PhotoCAD** can be obtained in ``Run`` by running scripts in **PhotoCAD**.
 
-Extract the ``IOPTEE_Si TFLN_400_PDK_2.1_Latitudeda_Customer.zip`` zip archive and copy it to the workspace folder. As shown in the figure below, the ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda`` folder is in the demo folder and parallel to .venv_demo.
+Extract the ``IOPTEE_Si TFLN_400_PDK_2.1_Latitudeda_Customer.zip`` archive and copy it to the workspace folder. As shown in the figure below, the ``IOPTEE_Si_TFLN_400_V2p1_Latitudeda`` folder is in the demo folder and parallel to .venv_demo.
 
 
 .. image:: ../images/PhotoCAD_6.png
