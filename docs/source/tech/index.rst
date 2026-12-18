@@ -16,6 +16,7 @@ The technology in **IOPTEE Si TFLN** holds a number of common configuration file
    gdsii
    labels
    layers
+   metal
    metrics
    terminal
    wg

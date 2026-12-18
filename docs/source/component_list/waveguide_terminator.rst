@@ -8,6 +8,8 @@ waveguide_terminator_C
 
 C-band version.
 
+.. image:: ../images/waveguide_terminator_C.png
+
 +-------+---------------------+-----------------+---------+
 | ports | waveguide type      | position        | degrees |
 +=======+=====================+=================+=========+
@@ -18,6 +20,8 @@ waveguide_terminator_O
 **********************
 
 O-band version.
+
+.. image:: ../images/waveguide_terminator_O.png
 
 +-------+---------------------+-----------------+---------+
 | ports | waveguide type      | position        | degrees |

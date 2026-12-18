@@ -1,3 +1,3 @@
-labels.py
+label.py
 =============
-Define the font type and font size used in **IOPTEE Si TFLN**.
+Define the font size and text baseline used in **IOPTEE Si TFLN**. The default font is defined in ``font.py``.

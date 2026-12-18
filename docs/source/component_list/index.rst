@@ -10,7 +10,7 @@ Component library
    heater
    microring
    mmi
-   mzi
+   mzm
    pm
    sbend
    waveguide_terminator
