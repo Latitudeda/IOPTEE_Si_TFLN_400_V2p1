@@ -1,7 +1,7 @@
 auto_link.py
 =============
 
-Define the auto link policies between two waveguide type.
+Define the auto link policies between two waveguide types.
 
 For example:
 
